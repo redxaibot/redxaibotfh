@@ -1,0 +1,1 @@
+Flask==2.3.3 pyTelegramBotAPI==4.19.1 requests==2.31.0 gunicorn==21.2.0
